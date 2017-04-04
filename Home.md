@@ -1,1 +1,1 @@
-Welcome to the graspmore wiki!
+Welcome to the graspmore, place of those who dare!
